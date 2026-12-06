@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main() {
+    int balance, recharge;
+
+    printf("Enter Current Balance: ");
+    scanf("%d", &balance);
+
+    printf("Enter Recharge Amount: ");
+    scanf("%d", &recharge);
+
+    balance = balance + recharge;
+
+    printf("New Balance = %d", balance);
+
+    return 0;
+}
